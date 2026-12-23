@@ -106,6 +106,8 @@ def main():
         except urllib.error.HTTPError as error:
             unread.append(f"{c['name']} ({error.code})")
             continue
+        # Discord's own lines ("X follows this channel", "X pinned a message") and what was deleted at its source are no news.
+        messages = [m for m in messages if m.get("type", 0) in (0, 19, 20, 23) and text(m) != "[Original Message Deleted]"]
         # A channel of the server's own with a like name is not ARK's.
         ark = k not in (None, "boss") and k not in taken and (not messages or any(m["author"]["username"].startswith("ARK") for m in messages))
         if not ark and k != "boss" and not inside:
