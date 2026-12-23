@@ -1,0 +1,30 @@
+name: Publish the channels
+on:
+  schedule:
+    - cron: "4-59/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+    steps:
+      - if: env.DISCORD_BOT_TOKEN == ''
+        run: echo "::notice::Nothing to do yet. The secret DISCORD_BOT_TOKEN is missing."
+      - if: env.DISCORD_BOT_TOKEN != ''
+        uses: actions/checkout@v4
+      - if: env.DISCORD_BOT_TOKEN != ''
+        run: python3 publish.py
+      - if: env.DISCORD_BOT_TOKEN != ''
+        run: |
+          git add feed.json
+          git diff --cached --quiet && exit 0
+          git config user.name "ark-feed"
+          git config user.email "ark-feed@users.noreply.github.com"
+          git commit -m "New messages"
+          git push
