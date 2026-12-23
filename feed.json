@@ -7,12 +7,6 @@
    "name": "📣-announcements",
    "messages": [
     {
-     "id": "1585283057483645001",
-     "who": "gyndr",
-     "t": "Ark One Piece #🦑𝐫𝐨𝐜𝐤𝐰𝐞𝐥𝐥🦑",
-     "img": ""
-    },
-    {
      "id": "1584307285663023248",
      "who": "ARK: Survival Evolved #announcements",
      "t": "That Noglin is still looking for its next host… and today is your last chance to volunteer! 👀\n\nHead to Discord Quests, accept the ARK Quest, and play ARK: Survival Ascended for 15 minutes to claim your very own Noglin Avatar Decoration before the quest ends! <:poglin:866832146350080010> \n\nhttps://discord.com/quests/1578511629128179742\n@ARK News",
@@ -46,12 +40,6 @@
      "id": "1581585519861829643",
      "who": "ARK: Survival Evolved #announcements",
      "t": "**Would you like a Noglin munching on your Discord profile pic?\n\nHead to Discord Quests and accept the quest to simply play 15 minutes of ASA in order to unlock this lil goober** 🥹 \n\n <:PoglinFuego:866832146383896576> \n\n@ARK News",
-     "img": ""
-    },
-    {
-     "id": "1581011176211484747",
-     "who": "ARK: Survival Evolved #announcements",
-     "t": "[Original Message Deleted]",
      "img": ""
     },
     {
@@ -485,110 +473,22 @@
   {
    "key": "1585283882066911313",
    "name": "new-dino💀",
-   "messages": [
-    {
-     "id": "1585327267465142274",
-     "who": "tod13031980",
-     "t": "New Life #🔨new-stat-announcement",
-     "img": ""
-    },
-    {
-     "id": "1585327224435777793",
-     "who": "tod13031980",
-     "t": "New Life #🎨new-color-announcement",
-     "img": ""
-    }
-   ]
+   "messages": []
   },
   {
    "key": "1585278512649216081",
    "name": "boss👹",
-   "messages": [
-    {
-     "id": "1585314376624382085",
-     "who": "gyndr",
-     "t": "Ark One Piece #⚜𝐥𝐨𝐬𝐭-𝐜𝐨𝐥𝐨𝐧𝐲⚜",
-     "img": ""
-    },
-    {
-     "id": "1585314248689717271",
-     "who": "gyndr",
-     "t": "Ark One Piece #🐍𝐧𝐚𝐭𝐫𝐢𝐱-𝐭𝐡𝐞-𝐝𝐞𝐯𝐢𝐨𝐮𝐬🐍",
-     "img": ""
-    },
-    {
-     "id": "1585314208600293471",
-     "who": "gyndr",
-     "t": "Ark One Piece #🦖grendel🦖",
-     "img": ""
-    },
-    {
-     "id": "1585314201461727377",
-     "who": "gyndr",
-     "t": "Ark One Piece #🐲𝐧𝐮𝐧𝐚𝐭𝐚𝐤🐲",
-     "img": ""
-    },
-    {
-     "id": "1585314064425426956",
-     "who": "gyndr",
-     "t": "Ark One Piece #🦁𝐦𝐚𝐧𝐭𝐢𝐜𝐨𝐫𝐞🦁",
-     "img": ""
-    },
-    {
-     "id": "1585284765085466628",
-     "who": "tod13031980",
-     "t": "New Life #📣boss-fight-xp-note-run",
-     "img": ""
-    },
-    {
-     "id": "1585283034662436986",
-     "who": "gyndr",
-     "t": "Ark One Piece #🦑𝐫𝐨𝐜𝐤𝐰𝐞𝐥𝐥🦑",
-     "img": ""
-    },
-    {
-     "id": "1585279634583330998",
-     "who": "tod13031980",
-     "t": "ARK: RoGather Community #🐲│rg-live-boss-runs",
-     "img": ""
-    },
-    {
-     "id": "1585279281087647920",
-     "who": "tod13031980",
-     "t": "🌟𝑆𝑇𝐴𝑅𝐹𝐴𝐿𝐿🌟 #【📅】weekly-boss-schedule",
-     "img": ""
-    }
-   ]
+   "messages": []
   },
   {
    "key": "1585285201624310025",
    "name": "giveaway🎁",
-   "messages": [
-    {
-     "id": "1585327516070051982",
-     "who": "tod13031980",
-     "t": "New Life #🎁giveaway🎁",
-     "img": ""
-    },
-    {
-     "id": "1585327502463733810",
-     "who": "tod13031980",
-     "t": "New Life #🎁newlife-day-giveaway-week🎁",
-     "img": ""
-    }
-   ]
+   "messages": []
   },
   {
    "key": "1585328301784830055",
    "name": "xp-announcement",
-   "messages": [
-    {
-     "id": "1585328397075357900",
-     "who": "tod13031980",
-     "t": "New Life #📣xp-announcement",
-     "img": ""
-    }
-   ]
+   "messages": []
   }
  ]
 }
