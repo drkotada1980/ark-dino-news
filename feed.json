@@ -1,0 +1,594 @@
+{
+ "v": 1,
+ "server": "Ark Dino",
+ "rooms": [
+  {
+   "key": "announcements",
+   "name": "📣-announcements",
+   "messages": [
+    {
+     "id": "1585283057483645001",
+     "who": "gyndr",
+     "t": "Ark One Piece #🦑𝐫𝐨𝐜𝐤𝐰𝐞𝐥𝐥🦑",
+     "img": ""
+    },
+    {
+     "id": "1584307285663023248",
+     "who": "ARK: Survival Evolved #announcements",
+     "t": "That Noglin is still looking for its next host… and today is your last chance to volunteer! 👀\n\nHead to Discord Quests, accept the ARK Quest, and play ARK: Survival Ascended for 15 minutes to claim your very own Noglin Avatar Decoration before the quest ends! <:poglin:866832146350080010> \n\nhttps://discord.com/quests/1578511629128179742\n@ARK News",
+     "img": ""
+    },
+    {
+     "id": "1583680459424932004",
+     "who": "ARK: Survival Evolved #announcements",
+     "t": "## Community Crunch 536: ’Tis the Season for Loot! 🎄\n\nhttps://survivetheark.com/index.php?/articles.html/community-crunch-536-tis-the-season-for-loot-r2573/\n@ARK News",
+     "img": "https://images-ext-1.discordapp.net/external/94AxE_pta7OR9ker7JtMe0zMrBWf9BzW0TBlF0uqFE8/https/survivetheark.com/uploads/monthly_2026_12/ASA_WinterWonderland_2026_CC_536_18_December_StA_Cover_1200x675.png.493c016f873370a3e0ce8e9734fabacc.png"
+    },
+    {
+     "id": "1583672536422424758",
+     "who": "ARK: Survival Evolved #announcements",
+     "t": "Check out the newest mods and more in the latest Cross-Platform Mod Spotlight! 🦕\n\nPremium Mods featured in the Spotlight: Tribal Orcs, Sinister Abode & Moro’s Supercephalosornis\n\nhttps://www.youtube.com/watch?v=RGeuO2mQz1Q\n@ARK News",
+     "img": "https://images-ext-1.discordapp.net/external/wfMbMiQVCW-W3og2EClYxEbzV-zQAfKHAHw0q0Anq7I/https/i.ytimg.com/vi/RGeuO2mQz1Q/maxresdefault.jpg"
+    },
+    {
+     "id": "1582964260793884810",
+     "who": "ARK: Survival Evolved #announcements",
+     "t": "## The ARK: Dragontopia Original Soundtrack Is Here!\n\nThe adventure doesn't have to end when you leave the ARKs! 🐉\n\nWe're excited to share that the **ARK: Dragontopia Original Soundtrack**, composed by the incredible **Gareth Coker**, is now available to download for **FREE** for everyone who owns the **ARK: Dragontopia DLC on Steam**!\n\nFeaturing **60 minutes of brand-new music**, the soundtrack brings the sounds of Dragontopia beyond the game, so you can enjoy them wherever your adventures take you\n\n[Download the soundtrack](https://store.steampowered.com/app/4274570/ARK_Dragontopia_Soundtrack/) on Steam.\n@ARK News\nARK: Dragontopia Soundtrack\nThe soundtrack containing over 60 minutes of original music is composed and produced by Gareth Coker for ARK\\: Dragontopia and is included with the purchase of the DLC\\.",
+     "img": "https://images-ext-1.discordapp.net/external/-y8wzrz1ELPmUN2jeg8R4BZjq-OIT19W-eRhIM9iVpM/%3Ft%3D1797472288/https/shared.akamai.steamstatic.com/store_item_assets/steam/apps/4274570/26c4490fdd2dd542d9488fad61404beb55cd6f94/header.jpg"
+    },
+    {
+     "id": "1582188220660195425",
+     "who": "ARK: Survival Evolved #announcements",
+     "t": "## The Survival of the Fittest | December Playtest\n\nThe arena is calling once again, Survivors! \n\nStudio Sirens is bringing its take on **The Survival of the Fittest** back for a second playtest. The arena opens on **December 17**, and servers will be live through **December 29**. Jump in, see what you can break, and tell the team how it plays.\n\n### How to join\n- **New players** can join the waitlist by verifying their email and linking their Discord account on the playtest page. Invites will go out in waves before and during the test, so keep an eye on your Steam notifications.\n- **Signed up or played in October?** You’re already in. You’ll receive a new key on December 17 before servers go live.\n\n🏆  [Sign up for the playtest](https://player.gg/explore/games/the-survival-of-the-fittest)\n\n**No NDA.** Feel free to stream, record gameplay, post screenshots, and talk about your experience.\nSee you in the arena, Survivors!\n@ARK News",
+     "img": "https://cdn.discordapp.com/attachments/735188458972381194/1582174728305778719/16x9.jpg?ex=6b2cff4a&is=6b2badca&hm=7282e25be82b0127374c2d0d0481f255653f1d1541b88f62baec8fccce67bbae&"
+    },
+    {
+     "id": "1581585519861829643",
+     "who": "ARK: Survival Evolved #announcements",
+     "t": "**Would you like a Noglin munching on your Discord profile pic?\n\nHead to Discord Quests and accept the quest to simply play 15 minutes of ASA in order to unlock this lil goober** 🥹 \n\n <:PoglinFuego:866832146383896576> \n\n@ARK News",
+     "img": ""
+    },
+    {
+     "id": "1581011176211484747",
+     "who": "ARK: Survival Evolved #announcements",
+     "t": "[Original Message Deleted]",
+     "img": ""
+    },
+    {
+     "id": "1580795685475979325",
+     "who": "ARK: Survival Evolved #announcements",
+     "t": "Tame the legends. Rule the skies! 🐉☁️\n\nAwaken in a cloudbound paradise of fractured floating islands where myths take flight.\n\nARK: Dragontopia is LIVE NOW on all platforms!\nhttps://www.youtube.com/watch?v=OSDfokjc-DA\n@ARK News",
+     "img": "https://images-ext-1.discordapp.net/external/swIGbhyOb130pTuORcTX1_XOQaaltYfmuepHUYimghs/https/i.ytimg.com/vi/OSDfokjc-DA/maxresdefault.jpg"
+    },
+    {
+     "id": "1580749914458038444",
+     "who": "ARK: Survival Evolved #announcements",
+     "t": "🐉  Heads up, Survivors, we’re busy getting our dragons in a row and aiming to launch ARK: Dragontopia this evening, Pacific Time. We’ll give you a heads-up when we’re closer to launch time, so keep an eye out.\n\n<:DodoHype:985608720610381885> *edit*: <t:1796959800:F>\n\n@ARK News",
+     "img": ""
+    },
+    {
+     "id": "1578582468489908294",
+     "who": "ARK: Survival Evolved #announcements",
+     "t": "Check out the newest mods and more in the latest Cross-Platform Mod Spotlight! 🦕\n\nPremium Mods featured in the Spotlight: Versatile Skin & Farazi Prefabs\n\nhttps://www.youtube.com/watch?v=LAq1jfZTIjc\n@ARK News",
+     "img": "https://images-ext-1.discordapp.net/external/gx0VIis8JHl7ZVPPwIAs6gej9PNbeKMq4uYb0Zt_oCM/https/i.ytimg.com/vi/LAq1jfZTIjc/maxresdefault.jpg"
+    },
+    {
+     "id": "1578582468120813694",
+     "who": "ARK: Survival Evolved #announcements",
+     "t": "## Community Crunch 535: Prepare to Soar! 🐉\n\nhttps://survivetheark.com/index.php?/articles.html/community-crunch-535-prepare-to-soar-r2571/\n@ARK News",
+     "img": "https://images-ext-1.discordapp.net/external/AT87XGLEcjEayTp_wf-FitS2yx3DBuSm5qGUaau7NJg/https/survivetheark.com/uploads/monthly_2026_12/ASA_Dragontopia_CC_535_4_December_StA_Cover_1200x675.png.bde67037b7e479547e6060ecd470ead3.png"
+    },
+    {
+     "id": "1576046355321852058",
+     "who": "ARK: Survival Evolved #announcements",
+     "t": "## Community Crunch 534: Watt a Wonderful World ⚡️\n\nhttps://survivetheark.com/index.php?/articles.html/community-crunch-534-watt-a-wonderful-world-r2570/\n@ARK News",
+     "img": "https://images-ext-1.discordapp.net/external/hH6mxvYeCCq0Wk-O-4zzrKPAYBUKfpIr_mS-uV22CQc/https/survivetheark.com/uploads/monthly_2026_11/ASA_Silvanor_Vitryon_CC_534_20261127_StA_Cover_1200x675.png.54478452fe145a7d6ab92af59629caa5.png"
+    },
+    {
+     "id": "1576046355120398469",
+     "who": "ARK: Survival Evolved #announcements",
+     "t": "Check out the newest mods and more in the latest Cross-Platform Mod Spotlight! 🦕\n\nhttps://www.youtube.com/watch?v=U1ZZO0YerY8\n@ARK News",
+     "img": "https://images-ext-1.discordapp.net/external/xiPOtyqL8atWtnk9kuXPFThgwbbmhXDd_2fPsbiU4rw/https/i.ytimg.com/vi/U1ZZO0YerY8/maxresdefault.jpg"
+    },
+    {
+     "id": "1573502579353329666",
+     "who": "ARK: Survival Evolved #announcements",
+     "t": "## Community Crunch 533: A Matter of Scale 🐲\n\nhttps://survivetheark.com/index.php?/articles.html/community-crunch-533-a-matter-of-scale-r2569/\n@ARK News",
+     "img": "https://images-ext-1.discordapp.net/external/r-PQri7BArajupSq-OEO53LNClKpEYyU6kOqMc5-rDs/https/survivetheark.com/uploads/monthly_2026_11/ASA_Khoron_Zuffin_CC_533_20_November_StA_Cover_1200x675.png.1ac45fdffa728af632c1a609cec3a685.png"
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "name": "📯news",
+   "messages": [
+    {
+     "id": "1558290810405920768",
+     "who": "ARK: Survival Evolved #ark-discord-news",
+     "t": "🦤 **DodoMail is currently undergoing maintenance** while we get our delivery dodos back in pecking order.\n\nThanks for your patience!\n@ARK Discord News",
+     "img": ""
+    },
+    {
+     "id": "1437054347560358013",
+     "who": "ARK: Survival Evolved #ark-discord-news",
+     "t": "I wanna shout out one of our long-time mods, Otter, who’s helped keep this place running for years, and to wish her a happy birthday.\n\nOtter is someone who pays attention to people. She notices when regulars in the community are having a rough day and remembers the little details. One of the things she’s known for (aside from creepy PFP's and never going to bed ) is keeping track of birthdays and ~~spamming~~ cheerfully reminding everyone to wish the person happy birthday, because she wants people to feel seen and valued on their day. \n\n**Otter fcking loves birthdays you don't understand**\n\nThis year, I'd like to return that kindness ~~by spamming her instead~~so I'd be be grateful if you left her a lil birthday message and/or otter emojis in this thread. \n\n<a:balloons:1437046298732920882> <a:OtterParty:975964963829059634> <a:balloons:1437046298732920882> \n\n@ARK Discord News",
+     "img": ""
+    },
+    {
+     "id": "1341908300828119123",
+     "who": "ARK: Survival Evolved #ark-discord-news",
+     "t": "**New Channel for Live Ops Updates!**\n\nHey @ARK Discord News , we've introduced <#1341279223628828804> as the dedicated space for all live ops announcements. Going forward, updates on server status, maintenance, and other live operations will be posted there instead of <#735188458972381194>.\n\nIf you want to stay informed, be sure to follow <#1341279223628828804> for the latest updates as they happen! 🔔",
+     "img": ""
+    },
+    {
+     "id": "1261101370799296563",
+     "who": "ARK: Survival Evolved #ark-discord-news",
+     "t": "Hello Survivors\n\nSmall update, the `#building-discussions` channel has been removed, and discussion is now permitted in the <#762870279529299998> channel. Check out the <#735196230438617169> for more information about the new rules.\n\nThat's all <:fingerguns:946755815241572403> \n\n@ARK Discord News",
+     "img": ""
+    },
+    {
+     "id": "1231013397164986488",
+     "who": "ARK: Survival Evolved #ark-discord-news",
+     "t": "Hello Survivors!\n\nThe Official ARK discord has had steady growth since it opened in September 2020. We're currently sitting at over 275,000 members!\n\nNaturally as any community grows you need to bring on more willing volunteers to help keep the community welcoming and safe, and so we are again looking for more moderators to join the ARK discord moderation team.\n\nIf you are interested in joining the ARK discord team as a volunteer moderator please submit an application form: https://forms.gle/4kdL1HDw1rsmPJhZ8\n\n**NOTE: If you submitted an application months ago, please submit a new application to refresh your interest in volunteering.**\n\nThank you <:velukopoglin:976228818668888134>\n\n@ARK News @ARK Discord News",
+     "img": "https://images-ext-1.discordapp.net/external/M0Yx0jlJ5tzRS8zms1kK4QM15NxbSj09YiIQJKCtDUU/https/lh3.googleusercontent.com/-08X3xS3sLFRiHxzu9iGfuBQnwN2fKuQs25r2js2mvfMEISYKCdtJ64J4vIA1K20oiW1cZ-33iM%3Dw1200-h630-p"
+    },
+    {
+     "id": "1181718691574984704",
+     "who": "ARK: Survival Evolved #ark-discord-news",
+     "t": "Hey folks, we've tweaked the perms on <#1181446151992516678> to assist our QA Team in gathering useful bug reports etc specifically related to the PTR beta branch. It's just too spammy with unrelated messages <a:pepecomfysadlaptop:958789246582390794> \n\nAll platform roles can still view <#1181448421643661363> \n\n\n@ARK Discord News",
+     "img": ""
+    },
+    {
+     "id": "1176159461124091995",
+     "who": "ARK: Survival Evolved #ark-discord-news",
+     "t": "Hello Survivors\n\nThe bot that runs the <#920202930466996244> channel has been updated and its now compatible with **ARK: Survival Ascended**. \n\nIf you haven't done so already, feel free to **\"Enable Following\"** on the Server Rates channel to get updated whenever the rates change on official servers!\n\nPlease let me know if you're having any issues with the bot, its a work in progress so feedback is greatly appreciated!\n\n@ARK Discord News",
+     "img": ""
+    },
+    {
+     "id": "1168745315948568598",
+     "who": "ARK: Survival Evolved #ark-discord-news",
+     "t": "Hello Survivors, \n\nThis will be the last time we ping @ARK News for news regarding the ***PlayARK Discord itself***, as we've added a new @ARK Discord News role for notifying users of changes to the Discord. \n\nIf you'd like to keep up to date with changes to the ARK Discord, head over to  <id:customize> and subscribe to the @ARK Discord News role. Otherwise, don't subscribe and you won't hear from this channel again. <:fingerguns:946755815241572403>",
+     "img": "https://cdn.discordapp.com/attachments/757205592514363453/1168744587926450176/image.png?ex=6b2d31f7&is=6b2be077&hm=f18297606a16cfc6e324c3bc82114e80c09ab2b5725c3f5451bbc4f04c84871f&"
+    },
+    {
+     "id": "1168704997559652467",
+     "who": "ARK: Survival Evolved #ark-discord-news",
+     "t": "Hello Survivors \n\nDue to issues with our dynamic voice channel bot, we will be disabling voice channels in this Discord until further notice.\n\nThank you for understanding 🙏 \n\n@ARK News",
+     "img": ""
+    },
+    {
+     "id": "1164391497693663323",
+     "who": "ARK: Survival Evolved #ark-discord-news",
+     "t": "Our Admins are doing a little maintenance and sprucing up on the Discord as we prepare for ASA. You may notice updated channel names, categories and general housekeeping (new server name too!). In light of this, they have removed the TSOTF channels so we can have a fresh slate for the Survival of The Fittest as it drops with ASA. They'll be back really soon! \n\n*also holy crap we hit 200k members....lets punt a giveaway until after launch and pretend it happened then okay* \n\n@ARK News \n*get pinged* <a:Pepegiggle:745150705488232529>",
+     "img": ""
+    },
+    {
+     "id": "1158613696537448641",
+     "who": "ARK: Survival Evolved #ark-discord-news",
+     "t": "so we have a temp channel <#1158573976134627348> and you can go https://topsters.org/ to organise yours and share them in the channel if you'd like \n\nenjoying getting a read of people from their choices hehe\n\n@ARK News",
+     "img": ""
+    },
+    {
+     "id": "1151094087697571841",
+     "who": "ARK: Survival Evolved #ark-discord-news",
+     "t": "Hey folks, we're doing a prune of longterm inactive members. I think it's putting some strain on the server hehe so apologies for the lag here whilst this wraps up <:pepeballoon:737618054577651712>  \n\n@ARK News",
+     "img": ""
+    },
+    {
+     "id": "1111127627894362122",
+     "who": "ARK: Survival Evolved #ark-discord-news",
+     "t": "Hello Survivors\n\nWe've decided to overhaul the Server Ads and Recruitment channels to make it easier to post and find ads. \n## Changes\n- The Server Ads and Recruitment channels are **Forum Channels** instead of **Text Channels** \n- Instead of having (6) Server Ad channels and (3) Recruitment Channels, there's now just one of each.\n- You can use **tags** to filter all posts for the **game mode** and **platform** you're looking for. \n    - For example, if you're looking for a PvP Steam server, just select the ⚔️ **pvp** and <:Steam:1036396731971145728> **steam/egs** tags.\n## Guidelines\nCheck out the Guidelines before using these channels:\n- https://discord.com/channels/729837326120910915/1110974200275021885\n- https://discord.com/channels/729837326120910915/1110974544853860493\n## Other Notes\nAs you may have guessed, this means we will be archiving the old channels and removing the existing ads from the server's search history. We get that this isn't ideal, and we delayed this change for a while to avoid archiving ads until we were certain that we wouldn't need to do it again in the future, but at this point we expect this will be the last archiving pass unless some significant Discord change occurs that we couldn't have anticipated.\n\nThat said, we appreciate that you've all put a lot of effort into your ads and we wouldn't want you to have to rewrite them from scratch. For that reason, instead of deleting the current Server Ads and Recruitments channels, we're just going to disable the ability to send new messages in them and move them down to the bottom of the channel list for the time being. We'll keep them there until <t:1686192720:D> to give you all lots of time to copy over your old ads to the new channels.\n\nIf you have any feedback or concerns about these changes, please send a message to @Dodo Mail and we'll take a look\n\nThank you all for understanding!\n\n@ARK News",
+     "img": "https://cdn.discordapp.com/attachments/757205592514363453/1111126531775922217/image.png?ex=6b2d3378&is=6b2be1f8&hm=aeb1638b5fd8288e7f2f4f17296bb837e3f5951d20e3c2e78607b1b6ee54d5da&"
+    },
+    {
+     "id": "1065313744990777434",
+     "who": "ARK: Survival Evolved #ark-discord-news",
+     "t": "Hello Survivors!\n\nThe Official ARK: Survival Evolved discord has had steady growth since it opened in September 2020. We currently have over 180,000 users and still growing!\n\nNaturally as any community grows you need to bring on more willing volunteers to help keep the community welcoming and safe, and so we are again looking for more moderators to join the ARK discord moderation team.\n\nIf you are interested in joining the ARK discord team as a volunteer moderator please submit an application form: https://t.co/3QEQ51WsUA\n\n**NOTE: If you submitted an application months ago, please submit a new application to refresh your interest in volunteering.**\n\nThank you \n\n@ARK News\n\n🆕 **EDIT: Applications are now closed**",
+     "img": "https://images-ext-1.discordapp.net/external/M0Yx0jlJ5tzRS8zms1kK4QM15NxbSj09YiIQJKCtDUU/https/lh3.googleusercontent.com/-08X3xS3sLFRiHxzu9iGfuBQnwN2fKuQs25r2js2mvfMEISYKCdtJ64J4vIA1K20oiW1cZ-33iM%3Dw1200-h630-p"
+    },
+    {
+     "id": "1049548285561548871",
+     "who": "ARK: Survival Evolved #ark-discord-news",
+     "t": "**Hello Survivors!** \n\n<:voice:585783907673440266> A few months ago we disabled our Voice Channels to allow the bot developer some time to rework the bot and add some new features. These changes are almost complete, so today we will be re-enabling the Voice Channels on an experimental basis for you all to try out!\n\n🎙️ These voice channels are self-moderated, meaning you're responsible for ensuring the members within your channel are behaving. You can grant and deny access to specific users using slash commands. __**Before starting, check out <#790035704917917726> to learn more!**__\n\n🪲 As mentioned previously, the bot is being re-enabled on an experimental basis, if you find any bugs please feel free to report them to @FM .\n\n__New Features:__\n• Denied users are now automatically kicked from the channel when denied\n• Channels are automatically deleted when the owner leaves (unless they `/transfer` ownership)\n• Commands are now in `/slash` format rather than `!prefix` format\n• ...and much more \n\n__Known Bugs (being worked on):__\n~~• As the channel owner, if you mute, unmute, deafen, or close your stream, the channel will close.~~ Fixed\n\n@ARK News",
+     "img": ""
+    }
+   ]
+  },
+  {
+   "key": "patch-notes",
+   "name": "🔔-pc-patch-notes",
+   "messages": [
+    {
+     "id": "1585177450319577221",
+     "who": "ARK: Survival Evolved #pc-patch-notes",
+     "t": "### v104.11 - Minor version for Servers\n\n- Fixed sometimes getting stuck when dismounting a dino or ship.\n- Further improved spawn rates across on Dragontopia.\n- Fixed a couple exploits.\n\n@Steam @Xbox @Windows @Playstation",
+     "img": ""
+    },
+    {
+     "id": "1585046341896118346",
+     "who": "ARK: Survival Evolved #pc-patch-notes",
+     "t": "## v104 - Major version for Servers and Clients\n\n- Winter Wonderland is now live!\n  - Full Winter Wonderland [details here](https://survivetheark.com/index.php?/articles.html/community-crunch-536-tis-the-season-for-loot-r2573/)\n\n### Changes\n- Increased the cooldown of Xeranox’s healing ability (C) to 45 seconds.\n- Defeating Drathorak now awards a placeable flag to each eligible player and adds a trophy to the boss loot container.\n- Added Dragontopia music to the Bob’s Tall Tales Piano.\n- Reduced the default interval between Elemental Island shutdowns from 5 to 3 in-game days.\n  - Elemental Island Shutdown Settings\n  - Unofficial server owners and single-player hosts can adjust these settings under [ServerSettings] in GameUserSettings.ini. Both default to 1, which matches Official settings.\n    - ElementalIslandShutdownFrequencyMultiplier=1.66667\n    - ElementalIslandShutdownDurationMultiplier=1\n  - ElementalIslandShutdownFrequencyMultiplier controls how often shutdowns occur. Set it to 0 to keep the island permanently shut down and safe.\n  - ElementalIslandShutdownDurationMultiplier controls how long each shutdown lasts. A value of 2 doubles the duration. For example, a half-day shutdown becomes a full day. Set it to 0 to keep the island permanently charged and dangerous.\n\n### Bug Fixes\n- Fixed an issue that could teleport players out of a cave while riding a flyer on Dragontopia.\n- Fixed a server hang related to creature wind boosts.\n- Fixed hotbar items being lost when dying in the void on Dragontopia.\n- Fixed an issue that prevented Vitryon from completing its crystal harvesting milestone.\n- Fixed too many dragons spawning around Dragon Nests with a single egg.\n- Fixed a multiplayer disconnect when using the Ping Tracker’s radial menu near Dragontopia’s world border.\n- Fixed the Steampunk Forge failing to smelt Dragontopia Gold after a restart.\n- Fixed collision issues with Airships and Dropships in multiplayer.\n- Fixed some mesh holes on Dragontopia.\n- Fixed various exploits.\n\n@Steam @Xbox @Windows @Playstation",
+     "img": ""
+    },
+    {
+     "id": "1583914087740481683",
+     "who": "ARK: Survival Evolved #pc-patch-notes",
+     "t": "### v103.4 - Minor version for Xbox and PlayStation Clients\n\n- Adjusted stasis ranges for Single Player and Non-Dedicated.\n\n@Xbox @Playstation",
+     "img": ""
+    },
+    {
+     "id": "1583642266436767994",
+     "who": "ARK: Survival Evolved #pc-patch-notes",
+     "t": "## v103.5 - Major version of Servers and Clients (v103.3)\n\n### Changes\n- Dragontopia\n  - Elemental Dragons now heal to full when taming begins.\n  - Increased some requirements during Pyraxus’s taming minigame.\n  - Reduced aggressive creature spawns across the Electric Ruin Islands.\n  - Added ledge detection for creature AI on Dragontopia.\n  - Increased the spawn rate and maximum number of active Supply Crates on Dragontopia.\n  - Extended the pickup timer for Shipyards and Air Shipyards to match Large Platforms.\n  - Reaper pregnancies conceived on Dragontopia can now progress there even when FreezeReaperPregnancy is enabled.\n  - Increased Nanuqo’s base Freeze duration from 3 to 6 seconds against players and enemy tames, and from 6 to 10 seconds against wild creatures.\n  - Reduced Draconic Chestpiece durability loss while gliding by 50%.\n  - Improved reward cache loot quality at every difficulty for Fortress Assault and Dragon Prison Outposts.\n  - Reduced Alchemy Cannon crafting costs.\n  - Reduced the cloning cost of Qilin.\n  - Increased Melee Damage gained per level-up by 20% for all elemental dragons, Khoron, and Xeranox.\n  - Increased Health gained per level-up by 20% for all elemental dragons and by 8% for Khoron.\n  - Reduced the Alchemy Crystal cost to unlock a Watchtower from 100 to 50.\n  - Capped Zuffin’s taming color sequence at four steps. On-screen flashes and egg nest markers now display color names.\n\n- Astraeos\n  - Added Griffins to Phokintos, Khorintos and Lemnokis.\n\n### Bug Fixes\n- Fixed an issue that caused Potion Recipes not to drop.\n- Fixed the Backpack Incubator recipe to require a Pyraxus Scale.\n- Added a health marker for Drathorak’s Ice Ball weak point.\n- Fixed players getting stuck when dismounting a dragon while they had a companion.\n- Fixed creature item caches dropped over the void displaying equipment slots.\n- Fixed the completed Qilin riding XP milestone notification reappearing on dismount.\n- Fixed overly loud gliding sounds on Umbra and Lumina that could keep playing after gliding ended.\n- Prevented harvesting the large redwoods that support tree platforms on Dragontopia.\n- Fixed an issue that caused players to rubber-band back to the airship steering wheel after dismounting.\n- Fixed some airship cannons becoming unusable near enemy airships.\n- Qilin taming now correctly requires Rockarrots.\n- Adjusted ambient audio in parts of Dragontopia.\n- Fixed Zuffin shields incorrectly granting immunity to debuffs, including Bola effects.\n- Fixed aquatic creatures being unable to swim to the surface of a lake in the Electric Ruins.\n- Fixed a supply drop spawning inside the terrain.\n- Fixed baby Xeranox model detail up close on Low and Medium graphics settings.\n- Fixed airship anchoring with a gamepad.\n- Fixed the airship maiden voyage music cutting out when the ship stopped.\n- Crafting an Alpha Classic Dragon Offering now also grants credit for the Gamma and Beta milestones.\n\n@Steam @Xbox @Windows @Playstation",
+     "img": ""
+    },
+    {
+     "id": "1583642265711149253",
+     "who": "ARK: Survival Evolved #pc-patch-notes",
+     "t": "## Bug Fixes (continued)\n- Improved the appearance of environmental clutter on the Elemental Island.\n- Fixed battle music failing to play when fighting Stone Army constructs.\n- Fixed Outpost music failing to play while aboard an airship.\n- Fixed Dragontopia dragon milestones and skill tree progress failing to track on other maps.\n- Fixed a hitch when opening the inventory of a structure linked to a Library containing blueprints.\n- Fixed the gamepad cursor’s starting position when selecting a server during a transfer. It now starts on the Join button.\n- The team ping cooldown notification now appears only when attempting to ping while on cooldown.\n- Fixed cases where other UI overlapped the camera adjustment UI while holding Alt.\n- Fixed certain light-emitting structures disappearing after reloading a single-player save.\n- Fixed torches and other fire-based lights losing their flame effects after going out of render range in single-player.\n- Fixed shipyards spawning extra Portable Ladders after server restarts.\n- Fixed an issue where Cryopodding and redeploying an addicted Ferox could reset its Element feeding requirement.\n- Fixed a spot in the Genesis Part 1 volcano cave where players could build on PvP servers.\n- Fixed multiple mesh holes across Aberration, Ragnarok, Scorched Earth and The Island.\n- Improved the appearance of paper birch trunks.\n- Fixed Federation Power Suit footsteps playing at full volume regardless of distance.\n- Fixed Enigmasaur failing to respond to whistle commands.\n- Fixed a game freeze when transforming a shoulder-mounted Pyromane into its large form.\n- Fixed Lost Colony’s Heavy Footed visual effect replaying whenever it came back into view.\n- Fixed various exploits.\n\n@Steam @Xbox @Windows @Playstation",
+     "img": ""
+    },
+    {
+     "id": "1582848701897117749",
+     "who": "ARK: Survival Evolved #pc-patch-notes",
+     "t": "### v102.6 - Minor version for Servers\n\n- Fixed an exploit\n\n@Steam @Xbox @Playstation  @Windows",
+     "img": ""
+    },
+    {
+     "id": "1582559452157186098",
+     "who": "ARK: Survival Evolved #pc-patch-notes",
+     "t": "## v102.5 - Major version for Servers and Clients\n\n## Changes\n### Dragons & Flight\n- Dragon Sprint on all Dragons is now unlocked by default, and Dive now costs 1 skill point.\n- Simplified Elemental Dragon offering missions by reducing some requirements and removing others.\n- Increased the taming phase timers for Xeranox’s Hunt, Khoron’s Petrify and Kill, and Vitryon’s crystal kills from 3 to 6 minutes.\n- Taming progress from qualifying kills during Xeranox’s Hunt and Vitryon’s crystal kill phase now scales with the target’s size.\n- Xeranox’s Hunt no longer selects Stone Army targets.\n- Made it easier to hit wild Khoron with a thrown Alchemy Shield during taming.\n- Khoron’s Quartz and Toxic Heavy Bites now deal damage on both snaps.\n- Increased the walking distance required during Qilin taming.\n- Reduced the teleport preparation time for the tamed Drathorak from 60 to 20 seconds.\n- Reduced Qilin’s flight unlock cost to 5 skill points, down from 10.\n### World & Encounters\n- Increased wild creature spawns in the Scarlet Frostlands and Ashbloom Peaks.\n- Halved creature spawn counts in the void.\n- Expanded Zuffin spawns across Dragontopia’s biomes.\n- Prevented wild creatures from spawning on Watchtowers.\n- Added Magmasaur nests with eggs near existing Magmasaur spawn areas.\n- Doubled Golden Isle spawns and Gold harvesting yields.\n- Reduced Dragon Nest spawns.\n- Added Rockarrots to the Elder Tree biome.\n- Crystal cacti now yield sap when harvested.\n- Updated music across Dragontopia.\n\n## Bug Fixes\n### Dragontopia\n- Fixed an issue that caused flyers on Dragontopia to consume too much stamina for attacks and abilities.\n- Fixed player turrets taking too long to target airships entering their range.\n- Fixed creatures turning in place unexpectedly while on a rotating ship or airship.\n- Fixed the Evacuation Alert appearing too early during Fortress Assault.\n- Fixed the Drathorak reward crate floating above the ground.\n- Improved weak point targeting for unridden dragons during the Drathorak fight.\n- Fixed an issue that made Lumina’s Heavy Bite cooldown longer than intended.\n- Prevented environmental hazard damage during void rescues.\n- Fixed the void rescue halo lingering after mounting a flyer.\n- Fixed controller navigation when opening the brewing menu from the Potion Station inventory.\n- Replaced placeholder dome effects during Khoron taming.\n- Fixed the missing icon for unfertilized Zuffin eggs.\n- Fixed an issue where Dragontopia lights incorrectly required Lost Colony ownership.\n- Fixed a server crash related to the void system.\n### Galaxy Wars\n- Fixed an issue that caused the Dropship’s Creature Transport mode to remove creature’s saddles\n- Fixed an issue accessing the Dropship’s Cryofridge and other onboard structure inventories.\n- Fixed players appearing to sit when using a bed while wearing the Federation Power Suit.\n### General & Other Maps\n- Fixed Torpor and taming progress readings sometimes failing to update for unconscious creatures in stasis.\n- Fixed anti-mesh detection triggering incorrectly when teleporting into certain Astraeos boss arenas.\n- Fixed new Lost Colony single-player saves sometimes spawning excessive numbers of wild creatures.\n- Fixed Veilwyn clones transferring loot and harvested items to an overweight Veilwyn.\n- Fixed missing sounds when equipping gear in multiplayer.\n- Optimized Bloodstalker collision checks to reduce server processing costs.\n- Fixed incorrect range checks for structures attached to moving ships on dedicated servers.\n- Fixed several exploits.\n\n@Steam @Xbox @Playstation  @Windows",
+     "img": ""
+    },
+    {
+     "id": "1581886895913181306",
+     "who": "ARK: Survival Evolved #pc-patch-notes",
+     "t": "**101.21 - Minor version for Servers**\n\n- Fixed an issue where the Intro video would play every time you spawned in a server on Dragontopia.\n\n@Steam @Xbox @Playstation  @Windows",
+     "img": ""
+    },
+    {
+     "id": "1581505012121477312",
+     "who": "ARK: Survival Evolved #pc-patch-notes",
+     "t": "**v101.26 - Minor version for Servers**\n\n- Increased amount of active creatures on Official Dragontopia Servers\n- Reduced the Attention Systems aggro range for wild dragons\n- Reduced the Attention Systems aggro-fill rate for wild dragons\n- Prevent the Attention System from aggroing enemy Stone Dragons in the void when you are not flying on a dragon\n\n@Steam @Xbox @Playstation  @Windows",
+     "img": ""
+    },
+    {
+     "id": "1581411935432343696",
+     "who": "ARK: Survival Evolved #pc-patch-notes",
+     "t": "**v101.21 - Minor version for Xbox clients**\n\n- Crash fix on Lost Colony\n\n\n @Xbox",
+     "img": ""
+    },
+    {
+     "id": "1581298633641431143",
+     "who": "ARK: Survival Evolved #pc-patch-notes",
+     "t": "**v101.22 - Minor version for Servers** 🐉 \n\n- Fixed a player transferring issue. \n- Prevented an exploit. \n\n@Steam @Xbox @Playstation  @Windows",
+     "img": ""
+    },
+    {
+     "id": "1581179844077691064",
+     "who": "ARK: Survival Evolved #pc-patch-notes",
+     "t": "**v101.19 - Minor version for Servers**\n\n- Demolishing Alchemy Turrets no longer returns resources.\n- Destroying Gold Catalyst Nodes now yields only one Gold Catalyst.\n- Grinding Gold Catalysts now yields 10 Gold instead of 100.\n- Improved the Qilin’s taming process.\n- Drathorak adjustments:\n  - Effectively increased damage done to Drathorak’s weak points by 25% on all modes and difficulties, 50% on Single Player.\n  - Reduced Draconic Tek Sword damage against the boss’s stone minions, now requiring approximately three hits to kill them.\n  - Increased the chance of spawning Drathorak reward:\n    - Gamma: 25%\n    - Beta: 50%\n    - Alpha: 75%\n    - Single Player: 100%\n  - Prevented damage from outside the arena grid during the boss fight.\n  - Updated text and HUD notifications related to damage from outside the arena.\n- Fixed an issue that allowed dragons to transfer during ascension.\n- Fixed a crash that could occur when saving.\n\n@Steam @Xbox @Windows @Playstation",
+     "img": ""
+    },
+    {
+     "id": "1581006739896275066",
+     "who": "ARK: Survival Evolved #pc-patch-notes",
+     "t": "**v101.16 - Minor version for Servers**\n\n- Fixed an exploit\n- Temporarily disabled Marketplace from being placed on Dragontopia Official Servers\n- Added server commandline “-DisableHexagonStore” which prevents hexes from being spent or hexagon store from being activated\n- Set DisableHexagonStore live on Official Dragontopia Servers\n\n@Steam @Xbox @Windows @Playstation",
+     "img": ""
+    },
+    {
+     "id": "1580879214591090688",
+     "who": "ARK: Survival Evolved #pc-patch-notes",
+     "t": "**v101.13 - Minor version for Steam Clients **\n\n- Fix for a crash encountered when crafting Galaxy Wars Recall Beacon.\n\n@Steam",
+     "img": ""
+    },
+    {
+     "id": "1580822632809365526",
+     "who": "ARK: Survival Evolved #pc-patch-notes",
+     "t": "##  v101.8 - Major Version for Servers and Clients (Steam v101.8, Xbox v101., PlayStation v101.4)\n# ARK: Dragontopia is now live!\nAwaken in a cloudbound paradise of fractured floating islands where myths take flight. Guided by echoes of a lost dragonrider order, step off the edge and bond with the true rulers of the sky in ARK: Dragontopia\n- New Tameable Creatures\n  - Pyraxus — Soaring from volcanic calderas on wings of flame and obsidian, this relentless powerhouse spreads consuming fire across enemy ranks, erupting into volcanic fury to scour weakened foes from the skies.\n  - Nanuqo — Summon freezing rains and icy spikes to lock prey solid, then shatter frozen targets in a single crushing bite.\n  - Khoron — A two-headed marvel of stone and venom, built for solo mastery or tandem flight with a partner.\n  - Qilin — Gallop across land and cloud at breathtaking speed, deflecting blows mid-dash.\n  - Silvanor — A living guardian of bark, thorns, and ancient wildwoods.\n  - Vitryon — Shatter crackling orbs to snatch live crystals from midair, then unleash homing lightning salvos that leave enemies stunned.\n  - Xeranox — Warped by the untamed magic of the Elemental Sanctum, this four-winged berserker turns every wound into battle-fury.\n  - Zuffin — Worn on your back or wielded in hand, this spiky drake pilfers wild eggs unseen, shields you from harm, and launches like an explosive quill-bomb before zipping back.\n  - Drathorak — An ancient colossus freed by those brave champions who conquer Dragontopia's ultimate endboss!\n- New Structures & Vehicles\n  - Sky Platform and Sky Platform Generator — Claim the open clouds by anchoring tileable Sky Platforms around a powered Generator to raise your own aerial strongholds.\n  - Air Shipyard, Flying Sloop and Flying Brigantine — Take the helm of rune-lifted Sloop and Brigantine warships to chart your own path through the skyworld.\n    - Includes player-configurable Alchemy Cannons.\n  - Potion Station — Brew dozens of alchemical concoctions from Crystals, Dragon Scales, Gold, and Catalysts - from flight, stealth, and gravity fields to crafting fortunes, transformations, and fuel.\n    - Unlock a wide range of potion recipes.\n- New Weapons & Equipment\n  - Draconic Armor — Outfit your survivor in the Draconic\n  - Alchemy Shield — Parry blows to stagger attackers, then hurl your charged shield like a Captain's ricocheting boomerang through the enemy ranks.\n  - Dragonfire Launcher — Bring heavy anti-air firepower to the ground with direct, guided, or homing rockets built to knock rival flyers from the sky.\n  - Backpack Incubator — Strap fertilized eggs onto your back and complete field quests on the move to bond with your hatchlings and speed up dragon incubation.\n- New Cosmetics\n  - Draconic Tileset Cosmetic — Style your fortress with the gold-trimmed Draconic Structure Tileset and matching skins for furnishings\n  - Includes a full building tileset, seating, storage, signs, a billboard, and lights and lamps.\n  - Ranger Cosmetic Outfit — Outfit the Draconic Ranger armor skins to look every inch the legendary dragonrider you are.\n\n@Steam @Xbox @Windows @Playstation",
+     "img": ""
+    }
+   ]
+  },
+  {
+   "key": "server-rates",
+   "name": "📢-server-rates",
+   "messages": [
+    {
+     "id": "1585047644227641458",
+     "who": "ARK: Survival Evolved #server-rates",
+     "t": "Smalltribes server rates updated at <t:1797975060:t>\n**4.5** × Taming\n**4.5** × Harvesting\n**4.5** × XP\n0.5 × Mating Interval\n**4** × Maturation\n**4** × Hatching\n**0.6** × Cuddle Interval\n**4** × Imprinting\n1 × Hexagon Reward",
+     "img": "https://images-ext-1.discordapp.net/external/n-FhOd7rewYUEgOVt9Q3LGxW5B-1x4b6Cv5UHK4MJvM/https/i.stack.imgur.com/Fzh0w.png"
+    },
+    {
+     "id": "1585047610375278824",
+     "who": "ARK: Survival Evolved #server-rates",
+     "t": "Arkpocalypse server rates updated at <t:1797975060:t>\n**5** × Taming\n**5** × Harvesting\n**5** × XP\n0.5 × Mating Interval\n**5** × Maturation\n**5** × Hatching\n**0.6** × Cuddle Interval\n**5** × Imprinting\n1 × Hexagon Reward",
+     "img": "https://images-ext-1.discordapp.net/external/n-FhOd7rewYUEgOVt9Q3LGxW5B-1x4b6Cv5UHK4MJvM/https/i.stack.imgur.com/Fzh0w.png"
+    },
+    {
+     "id": "1585047440984117282",
+     "who": "ARK: Survival Evolved #server-rates",
+     "t": "Official server rates updated at <t:1797975060:t>\n**2** × Taming\n**2** × Harvesting\n**2** × XP\n**0.5** × Mating Interval\n**2** × Maturation\n**2** × Hatching\n**0.6** × Cuddle Interval\n**2** × Imprinting\n1 × Hexagon Reward",
+     "img": "https://images-ext-1.discordapp.net/external/n-FhOd7rewYUEgOVt9Q3LGxW5B-1x4b6Cv5UHK4MJvM/https/i.stack.imgur.com/Fzh0w.png"
+    },
+    {
+     "id": "1585046962321760347",
+     "who": "Dododex #ark-official-rates",
+     "t": "Official\n[Server rates](https://www.dododex.com/rates) have just been updated!\n🦖 Taming: `2×`\n🐣 Baby Mature: `2×`\n🐣 Egg Hatch: `2×`\n🪵 Harvesting: `2×`\n✨ XP: `2×`\n💕 Mating Interval: `0.5×`\n🤗 Imprint: `2×`\n🤗 Cuddle Interval: `0.6×`\n:",
+     "img": ""
+    },
+    {
+     "id": "1585046933238579297",
+     "who": "Dododex #ark-official-rates",
+     "t": "Small Tribes\n[Server rates](https://www.dododex.com/rates) have just been updated!\n🦖 Taming: `4.5×`\n🐣 Baby Mature: `4×`\n🐣 Egg Hatch: `4×`\n🪵 Harvesting: `4.5×`\n✨ XP: `4.5×`\n💕 Mating Interval: `0.5×`\n🤗 Imprint: `4×`\n🤗 Cuddle Interval: `0.6×`\n:",
+     "img": ""
+    },
+    {
+     "id": "1585046894290407629",
+     "who": "Dododex #ark-official-rates",
+     "t": "Arkpocalypse\n[Server rates](https://www.dododex.com/rates) have just been updated!\n🦖 Taming: `5×`\n🐣 Baby Mature: `5×`\n🐣 Egg Hatch: `5×`\n🪵 Harvesting: `5×`\n✨ XP: `5×`\n💕 Mating Interval: `0.5×`\n🤗 Imprint: `5×`\n🤗 Cuddle Interval: `0.6×`\n:",
+     "img": ""
+    },
+    {
+     "id": "1584738294489550929",
+     "who": "ARK: Survival Evolved #server-rates",
+     "t": "Arkpocalypse server rates updated at <t:1797901200:t>\n**3** × Taming\n**3** × Harvesting\n**3** × XP\n0.5 × Mating Interval\n**3** × Maturation\n**3** × Hatching\n**1** × Cuddle Interval\n**1** × Imprinting\n1 × Hexagon Reward",
+     "img": "https://images-ext-1.discordapp.net/external/n-FhOd7rewYUEgOVt9Q3LGxW5B-1x4b6Cv5UHK4MJvM/https/i.stack.imgur.com/Fzh0w.png"
+    },
+    {
+     "id": "1584738274990227528",
+     "who": "ARK: Survival Evolved #server-rates",
+     "t": "Official server rates updated at <t:1797901260:t>\n**1** × Taming\n**1** × Harvesting\n**1** × XP\n**1** × Mating Interval\n**1** × Maturation\n**1** × Hatching\n**1** × Cuddle Interval\n**1** × Imprinting\n1 × Hexagon Reward",
+     "img": "https://images-ext-1.discordapp.net/external/n-FhOd7rewYUEgOVt9Q3LGxW5B-1x4b6Cv5UHK4MJvM/https/i.stack.imgur.com/Fzh0w.png"
+    },
+    {
+     "id": "1584738274004566018",
+     "who": "ARK: Survival Evolved #server-rates",
+     "t": "Smalltribes server rates updated at <t:1797901200:t>\n**2.5** × Taming\n**2.5** × Harvesting\n**2.5** × XP\n0.5 × Mating Interval\n**2** × Maturation\n**2** × Hatching\n**1** × Cuddle Interval\n**1** × Imprinting\n1 × Hexagon Reward",
+     "img": "https://images-ext-1.discordapp.net/external/n-FhOd7rewYUEgOVt9Q3LGxW5B-1x4b6Cv5UHK4MJvM/https/i.stack.imgur.com/Fzh0w.png"
+    },
+    {
+     "id": "1584737499396440215",
+     "who": "Dododex #ark-official-rates",
+     "t": "Arkpocalypse\n[Server rates](https://www.dododex.com/rates) have just been updated!\n🦖 Taming: `3×`\n🐣 Baby Mature: `3×`\n🐣 Egg Hatch: `3×`\n🪵 Harvesting: `3×`\n✨ XP: `3×`\n💕 Mating Interval: `0.5×`\n🤗 Imprint: `1×`\n🤗 Cuddle Interval: `1×`\n:",
+     "img": ""
+    },
+    {
+     "id": "1584737447466631261",
+     "who": "Dododex #ark-official-rates",
+     "t": "Small Tribes\n[Server rates](https://www.dododex.com/rates) have just been updated!\n🦖 Taming: `2.5×`\n🐣 Baby Mature: `2×`\n🐣 Egg Hatch: `2×`\n🪵 Harvesting: `2.5×`\n✨ XP: `2.5×`\n💕 Mating Interval: `0.5×`\n🤗 Imprint: `1×`\n🤗 Cuddle Interval: `1×`\n:",
+     "img": ""
+    },
+    {
+     "id": "1584737410074415165",
+     "who": "Dododex #ark-official-rates",
+     "t": "Official\n[Server rates](https://www.dododex.com/rates) have just been updated!\n🦖 Taming: `1×`\n🐣 Baby Mature: `1×`\n🐣 Egg Hatch: `1×`\n🪵 Harvesting: `1×`\n✨ XP: `1×`\n💕 Mating Interval: `1×`\n🤗 Imprint: `1×`\n🤗 Cuddle Interval: `1×`\n:",
+     "img": ""
+    },
+    {
+     "id": "1583642734034690183",
+     "who": "Dododex #ark-official-rates",
+     "t": "Arkpocalypse\n[Server rates](https://www.dododex.com/rates) have just been updated!\n🦖 Taming: `5×`\n🐣 Baby Mature: `5×`\n🐣 Egg Hatch: `5×`\n🪵 Harvesting: `5×`\n✨ XP: `5×`\n💕 Mating Interval: `0.5×`\n🤗 Imprint: `5×`\n🤗 Cuddle Interval: `0.6×`\n:",
+     "img": ""
+    },
+    {
+     "id": "1583642721858486272",
+     "who": "Dododex #ark-official-rates",
+     "t": "Small Tribes\n[Server rates](https://www.dododex.com/rates) have just been updated!\n🦖 Taming: `4.5×`\n🐣 Baby Mature: `4×`\n🐣 Egg Hatch: `4×`\n🪵 Harvesting: `4.5×`\n✨ XP: `4.5×`\n💕 Mating Interval: `0.5×`\n🤗 Imprint: `4×`\n🤗 Cuddle Interval: `0.6×`\n:",
+     "img": ""
+    },
+    {
+     "id": "1583642697225211988",
+     "who": "Dododex #ark-official-rates",
+     "t": "Official\n[Server rates](https://www.dododex.com/rates) have just been updated!\n🦖 Taming: `2×`\n🐣 Baby Mature: `2×`\n🐣 Egg Hatch: `2×`\n🪵 Harvesting: `2×`\n✨ XP: `2×`\n💕 Mating Interval: `0.5×`\n🤗 Imprint: `2×`\n🤗 Cuddle Interval: `0.6×`\n:",
+     "img": ""
+    }
+   ]
+  },
+  {
+   "key": "status-updates",
+   "name": "status-update😍",
+   "messages": [
+    {
+     "id": "1585090863082639390",
+     "who": "ARK #status-updates",
+     "t": "You should see the servers coming back online, Survivors!\n\nHappy Winter Wonderland 🎄 \n@ARK Server News",
+     "img": ""
+    },
+    {
+     "id": "1585083120779005956",
+     "who": "ARK #status-updates",
+     "t": "Quick update, Survivors!\n\nOur hosting partner is investigating connection issues affecting servers.\n\nThank you for your patience. <:Meme_Sad_Cat_Thumbs_Up:1222033160443924530> \n@ARK Server News",
+     "img": ""
+    },
+    {
+     "id": "1585059122254979223",
+     "who": "ARK #status-updates",
+     "t": "🚧 Hey Survivors,\n\nWe’re aware of connectivity issues affecting our servers. Our team is investigating, and we’ll provide an update as needed.\n\nThank you for your patience. <:lovee:1042892948272054322>\n@ARK Server News",
+     "img": ""
+    },
+    {
+     "id": "1585025744822599793",
+     "who": "ARK #status-updates",
+     "t": "## ’Tis the season to be jolly, Survivors! 🎅❄️\n\nWinter Wonderland and all its goodies will drop <t:1797973200:R>!\n\nGet your creatures and survivors ready before it arrives! 🎄 \n\n@ARK News @ARK Server News",
+     "img": ""
+    },
+    {
+     "id": "1584945594529484932",
+     "who": "ARK #status-updates",
+     "t": "Heads up, @Xbox Survivors,\n\nXbox is currently experiencing issues with their account login system.\nKeep up to date here: https://support.xbox.com/en-US/xbox-live-status",
+     "img": ""
+    },
+    {
+     "id": "1583908166725275678",
+     "who": "ARK #status-updates",
+     "t": "@Xbox and @Playstation Survivors,\n\nQuick heads-up: we'll be deploying a patch at <t:1797703200:t>.\nPlayers will be briefly disconnected to download the update.\n\nIf you're venturing out around that time, we recommend finding a safe place to park your Survivor (and your tames!) before the update rolls out. <a:squirtlehype:925870136668348458>",
+     "img": ""
+    },
+    {
+     "id": "1582929852846182583",
+     "who": "ARK #status-updates",
+     "t": "## ⚠️ Upcoming Changes to Splinterstone Watchtower\n\nOn **Tuesday, December 22nd**, we’ll be making terrain and balance changes around Splinterstone Watchtower that may result in the destruction of existing bases and structures.\n\nIf you’ve built in the area, please review the affected locations and upcoming PvE and PvP changes ahead of the update.\n\n[Full details here](https://survivetheark.com/index.php?/forums/topic/774457-upcoming-changes-to-the-splinterstone-watchtower/)\n\n@ARK News @ARK Server News",
+     "img": ""
+    },
+    {
+     "id": "1582560120724914401",
+     "who": "ARK #status-updates",
+     "t": "Heads up Survivors, we'll be redeploying the Official Network shortly for a major version update including a bunch of Dragontopia balance improvements and bug fixes. \n\n@ARK Server News",
+     "img": ""
+    },
+    {
+     "id": "1581526201346949202",
+     "who": "ARK #status-updates",
+     "t": "The new servers are coming online! \n-# The list of the new servers is just above his message.\n\nGo forth, Survivors, and tame the skies! 🐉 ☁️ \n@ARK Server News",
+     "img": ""
+    },
+    {
+     "id": "1581509567089614939",
+     "who": "ARK #status-updates",
+     "t": "Hey Survivors, \n\nJust a heads up that new Official Dragontopia servers will drop in about one hour. <:DodoHype:985608720610381885> \n\nThis rollout will include a mix of server types, as listed below.\n> Asia-PVP-Consoles-Dragontopia1381\n> Asia-PVE-Dragontopia6652\n> Asia-PVP-Dragontopia2985\n> Asia-PVP-SmallTribes-Dragontopia9782\n> Asia-PVP-Dragontopia2983\n> Asia-PVP-ConsolesSmallTribes-Dragontopia8357\n> Asia-PVP-Dragontopia2984\n> Asia-PVE-Dragontopia6653\n> Asia-PVE-Dragontopia6654\n> EU-PVE-Dragontopia6647\n> EU-PVE-Dragontopia6648\n> EU-PVE-Dragontopia6649\n> EU-PVE-Dragontopia6650\n> EU-PVP-Consoles-Dragontopia1380\n> EU-PVP-Dragontopia2981\n> EU-PVP-Dragontopia2980\n> NA-PVE-Dragontopia6644\n> NA-PVE-Dragontopia6645\n> NA-PVE-Dragontopia6646\n> NA-PVP-Consoles-Dragontopia1379\n> NA-PVP-Dragontopia2978\n> NA-PVP-Dragontopia2979\n> OC-PVP-Dragontopia2982\n> OC-PVE-Dragontopia6651\n> EU-PVP-SmallTribes-Dragontopia9780\n> EU-PVP-SmallTribes-Dragontopia9781\n> EU-PVP-ConsolesSmallTribes-Dragontopia8356\n> NA-PVP-SmallTribes-Dragontopia9778\n> NA-PVP-SmallTribes-Dragontopia9779\n> NA-PVP-ConsolesSmallTribes-Dragontopia8355\n\nWe'll continue to monitor demand and roll out additional servers as required.\n\n@ARK Server News",
+     "img": ""
+    },
+    {
+     "id": "1581339827910213644",
+     "who": "ARK #status-updates",
+     "t": "<:xbox:956383020078751824>  **XBOX Lost Colony players**:\n\nWe’re working on a fix for the crashes some Xbox players are still experiencing on Lost Colony. In the meantime, if you’re crashing when trying to load in, this workaround may help you get back on the map.\n\n- Load into a different map in Single Player or on an Official server.\n- Go to Settings → Advanced and turn Console Access on.\n- Open the pause menu and press the View button (the two overlapping squares) on your Xbox controller. Enter `r.MaterialQualityLevel 0`.\n- With ARK still open, return to the main menu and load back into Lost Colony.\n\nOnce you’re back in, you can transfer off your server or take care of what you need to do on Lost Colony for now. When you’re done and have left the map, fully quit and relaunch ARK to clear the temporary graphics setting.\nThanks to everyone who’s sent in reports. We’ll get the fix live as soon as we can.\n\n@Xbox",
+     "img": ""
+    },
+    {
+     "id": "1581170996877066251",
+     "who": "ARK #status-updates",
+     "t": "@Windows Survivors should see ARK: Dragontopia now available.\n\nThank you for your patience. 🐉",
+     "img": ""
+    },
+    {
+     "id": "1581031027932143781",
+     "who": "ARK #status-updates",
+     "t": "Hey folks, just checking in to touch on a few things the team’s working on:\n\n<:dot:958824443445116960> **Windows** - We expect the Windows build to pass cert today.\n<:dot:958824443445116960> **Lost Colony on Xbox** - We have a fix for a crash in the works with high priority.\n<:dot:958824443445116960> **Split-screen** - On a separate note, I wanted to let those of you asking about split-screen know that we have a team working on it. The fix is fairly involved and will take a little time. We’ll share an update once we have a clearer timeline.\n\nWe’re also squashing miscellaneous bugs and tracking live issues, thanks to those who have flagged issues and submitted <#735196047944712235>\n\nKeep an eye out for another batch of fresh Official Dragontopia servers later today, with more likely to follow over the weekend depending on demand. We’ll give you a heads-up before they go live.\n\n<:cattoSalute:734093046261481512> \n\n@ARK Server News",
+     "img": ""
+    },
+    {
+     "id": "1579945288796213258",
+     "who": "ARK #status-updates",
+     "t": "The issue has been resolved!\n\nThank you for your patience.\n@ARK Server News",
+     "img": ""
+    },
+    {
+     "id": "1579932332477915261",
+     "who": "ARK #status-updates",
+     "t": "Survivors,  \n\nWe’re aware of an issue causing servers to not show up for some @Steam or @Playstation players. The team is currently investigating. \nIn the meantime, affected players may need to restart their clients.\n\n@ARK Server News",
+     "img": ""
+    }
+   ]
+  },
+  {
+   "key": "1585283882066911313",
+   "name": "new-dino💀",
+   "messages": [
+    {
+     "id": "1585327267465142274",
+     "who": "tod13031980",
+     "t": "New Life #🔨new-stat-announcement",
+     "img": ""
+    },
+    {
+     "id": "1585327224435777793",
+     "who": "tod13031980",
+     "t": "New Life #🎨new-color-announcement",
+     "img": ""
+    }
+   ]
+  },
+  {
+   "key": "1585278512649216081",
+   "name": "boss👹",
+   "messages": [
+    {
+     "id": "1585314376624382085",
+     "who": "gyndr",
+     "t": "Ark One Piece #⚜𝐥𝐨𝐬𝐭-𝐜𝐨𝐥𝐨𝐧𝐲⚜",
+     "img": ""
+    },
+    {
+     "id": "1585314248689717271",
+     "who": "gyndr",
+     "t": "Ark One Piece #🐍𝐧𝐚𝐭𝐫𝐢𝐱-𝐭𝐡𝐞-𝐝𝐞𝐯𝐢𝐨𝐮𝐬🐍",
+     "img": ""
+    },
+    {
+     "id": "1585314208600293471",
+     "who": "gyndr",
+     "t": "Ark One Piece #🦖grendel🦖",
+     "img": ""
+    },
+    {
+     "id": "1585314201461727377",
+     "who": "gyndr",
+     "t": "Ark One Piece #🐲𝐧𝐮𝐧𝐚𝐭𝐚𝐤🐲",
+     "img": ""
+    },
+    {
+     "id": "1585314064425426956",
+     "who": "gyndr",
+     "t": "Ark One Piece #🦁𝐦𝐚𝐧𝐭𝐢𝐜𝐨𝐫𝐞🦁",
+     "img": ""
+    },
+    {
+     "id": "1585284765085466628",
+     "who": "tod13031980",
+     "t": "New Life #📣boss-fight-xp-note-run",
+     "img": ""
+    },
+    {
+     "id": "1585283034662436986",
+     "who": "gyndr",
+     "t": "Ark One Piece #🦑𝐫𝐨𝐜𝐤𝐰𝐞𝐥𝐥🦑",
+     "img": ""
+    },
+    {
+     "id": "1585279634583330998",
+     "who": "tod13031980",
+     "t": "ARK: RoGather Community #🐲│rg-live-boss-runs",
+     "img": ""
+    },
+    {
+     "id": "1585279281087647920",
+     "who": "tod13031980",
+     "t": "🌟𝑆𝑇𝐴𝑅𝐹𝐴𝐿𝐿🌟 #【📅】weekly-boss-schedule",
+     "img": ""
+    }
+   ]
+  },
+  {
+   "key": "1585285201624310025",
+   "name": "giveaway🎁",
+   "messages": [
+    {
+     "id": "1585327516070051982",
+     "who": "tod13031980",
+     "t": "New Life #🎁giveaway🎁",
+     "img": ""
+    },
+    {
+     "id": "1585327502463733810",
+     "who": "tod13031980",
+     "t": "New Life #🎁newlife-day-giveaway-week🎁",
+     "img": ""
+    }
+   ]
+  },
+  {
+   "key": "1585328301784830055",
+   "name": "xp-announcement",
+   "messages": [
+    {
+     "id": "1585328397075357900",
+     "who": "tod13031980",
+     "t": "New Life #📣xp-announcement",
+     "img": ""
+    }
+   ]
+  }
+ ]
+}
