@@ -16,7 +16,7 @@
      "id": "1585462083967778979",
      "who": "ARK: Survival Evolved #announcements",
      "t": "## Which real-world creature will join the roster next? That's up to you!🦖\n\nThe **Community Creature Vote for Genesis Ascended Part 2 kicks off on December 28th**. Get those creature concepts ready!\n\nWe can't wait to see what you come up with!\n@ARK News",
-     "img": "https://cdn.discordapp.com/attachments/735188458972381194/1585447131018436739/Community_creature_Submissions_winnerquestionmark_Gen2-1.png?ex=6b324f74&is=6b30fdf4&hm=cc857825bdd0879e3cbc7989bf9122e3c205cb2b92d63b7ed4160df66731ecea&"
+     "img": "https://cdn.discordapp.com/attachments/735188458972381194/1585447131018436739/Community_creature_Submissions_winnerquestionmark_Gen2-1.png?ex=6b32f834&is=6b31a6b4&hm=80d633ad9f29e321d4333282a80cb1503289926969444ccaf95ddfe233d06ab6&"
     },
     {
      "id": "1584307285663023248",
@@ -187,6 +187,12 @@
    "name": "🔔-pc-patch-notes",
    "messages": [
     {
+     "id": "1586894882427899984",
+     "who": "ARK: Survival Evolved #pc-patch-notes",
+     "t": "**Winter Wonderland Mod Update - v66**\n-  increased Jolly Stone Army Airship spawns on Dragontopia from 10% to ~50%\n- Jolly Stone Army Airship now provide 10 random 2026 holiday cosmetic unlocks to everyone in range of destroying them (except for the 2026 WW unlocks)\n- Winter Wonderland Yuty spawn overrides will no longer override Modded Yuty classes\n\n@Steam @Xbox @Windows @Playstation",
+     "img": ""
+    },
+    {
      "id": "1585596235580969042",
      "who": "ARK: Survival Evolved #pc-patch-notes",
      "t": "**v104.12 - Minor version for Servers**\n-  Fixed a client crash when loading into a second map  (Caused by Winter Wonderland Mod. Please update your servers)\n- Increased the number of Potions produced per brew at the Potion Station.\n\n- Increased from 1 to 10 per brew:\n  - Potion of Featherfall\n  - Potion of Springstep\n  - Potion of Waterbreathing\n  - Potion of Polymorph\n  - Potion of Obscuring Mist\n  - Potion of Cinder Trail\n  - Potion of Chromatic Change\n  - Potion of Cleansing\n\n- Increased from 1 to 5 per brew:\n  - Potion of Acid\n  - Potion of Electricity\n  - Potion of Exhaustion\n  - Potion of Freshening\n  - Potion of Flame\n  - Potion of Frost\n  - Potion of Rupture\n  - Potion of Venom\n  - Potion of Berserker\n  - Potion of Rejuvenation\n  - Potion of Second Wind\n  - Potion of Stone Skin\n  - Potion of Vitality\n  - Potion of Speed\n  - Potion of Weightlessness\n  - Potion of Spoiling\n  - Potion of Health Transmutation\n  - Potion of Strength Transmutation\n  - Potion of Weight Transmutation\n\n@Steam @Xbox @Windows @Playstation",
@@ -268,12 +274,6 @@
      "id": "1581006739896275066",
      "who": "ARK: Survival Evolved #pc-patch-notes",
      "t": "**v101.16 - Minor version for Servers**\n\n- Fixed an exploit\n- Temporarily disabled Marketplace from being placed on Dragontopia Official Servers\n- Added server commandline “-DisableHexagonStore” which prevents hexes from being spent or hexagon store from being activated\n- Set DisableHexagonStore live on Official Dragontopia Servers\n\n@Steam @Xbox @Windows @Playstation",
-     "img": ""
-    },
-    {
-     "id": "1580879214591090688",
-     "who": "ARK: Survival Evolved #pc-patch-notes",
-     "t": "**v101.13 - Minor version for Steam Clients **\n\n- Fix for a crash encountered when crafting Galaxy Wars Recall Beacon.\n\n@Steam",
      "img": ""
     }
    ]
