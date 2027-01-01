@@ -187,6 +187,12 @@
    "name": "🔔-pc-patch-notes",
    "messages": [
     {
+     "id": "1588377663553282179",
+     "who": "ARK: Survival Evolved #pc-patch-notes",
+     "t": "**v104.14 - Minor version for Servers**\n* Fixed a server crash\n\n@Steam  @Xbox  @Windows  @Playstation",
+     "img": ""
+    },
+    {
      "id": "1586894882427899984",
      "who": "ARK: Survival Evolved #pc-patch-notes",
      "t": "**Winter Wonderland Mod Update - v66**\n-  increased Jolly Stone Army Airship spawns on Dragontopia from 10% to ~50%\n- Jolly Stone Army Airship now provide 10 random 2026 holiday cosmetic unlocks to everyone in range of destroying them (except for the 2026 WW unlocks)\n- Winter Wonderland Yuty spawn overrides will no longer override Modded Yuty classes\n\n@Steam @Xbox @Windows @Playstation",
@@ -268,12 +274,6 @@
      "id": "1581179844077691064",
      "who": "ARK: Survival Evolved #pc-patch-notes",
      "t": "**v101.19 - Minor version for Servers**\n\n- Demolishing Alchemy Turrets no longer returns resources.\n- Destroying Gold Catalyst Nodes now yields only one Gold Catalyst.\n- Grinding Gold Catalysts now yields 10 Gold instead of 100.\n- Improved the Qilin’s taming process.\n- Drathorak adjustments:\n  - Effectively increased damage done to Drathorak’s weak points by 25% on all modes and difficulties, 50% on Single Player.\n  - Reduced Draconic Tek Sword damage against the boss’s stone minions, now requiring approximately three hits to kill them.\n  - Increased the chance of spawning Drathorak reward:\n    - Gamma: 25%\n    - Beta: 50%\n    - Alpha: 75%\n    - Single Player: 100%\n  - Prevented damage from outside the arena grid during the boss fight.\n  - Updated text and HUD notifications related to damage from outside the arena.\n- Fixed an issue that allowed dragons to transfer during ascension.\n- Fixed a crash that could occur when saving.\n\n@Steam @Xbox @Windows @Playstation",
-     "img": ""
-    },
-    {
-     "id": "1581006739896275066",
-     "who": "ARK: Survival Evolved #pc-patch-notes",
-     "t": "**v101.16 - Minor version for Servers**\n\n- Fixed an exploit\n- Temporarily disabled Marketplace from being placed on Dragontopia Official Servers\n- Added server commandline “-DisableHexagonStore” which prevents hexes from being spent or hexagon store from being activated\n- Set DisableHexagonStore live on Official Dragontopia Servers\n\n@Steam @Xbox @Windows @Playstation",
      "img": ""
     }
    ]
